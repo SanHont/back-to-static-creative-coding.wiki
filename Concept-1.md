@@ -17,3 +17,7 @@ Om dit concept uit te werken moet ik wel wat inspiratie gaan op doen aangezien i
 
 
 Met deze 
+
+## Bouwen
+Ik heb de repo geforked en heb hier mijn component in overgenomen, hierdoor kan ik werken aan het project zonder dat ik de echte versie verpest.
+Tijdens het bouwen liep ik tegen wat problemen aan, ik heb hiervoor online gezocht hoe ik dit kon oplossen en heb daarmee grotendeels alles voor elkaar gekregen. Ik had nog wel wat problemen met de installatie bijvoorbeeld waarbij Sanne mij heeft geholpen en ook met wat JavaScript waarmee Thomas mij heeft geholpen.
