@@ -1,3 +1,8 @@
+## Idee presenteren
+Afgelopen woensdag hadden we een belangrijke deeltaak review. De docenten hadden de klas verdeeld in meerdere groepen, waarin we ons werk moesten presenteren aan elkaar. Hier konden we feedback krijgen en geven. Ik had op dit moment nog niet heel veel om te laten zien maar ik heb wel deze kans gebruikt om feedback te ontvangen door te presenteren wat ik wel had en eventjes snel gezamenlijk ideeën te bedenken. 
+
+Tijdens deze sessie, waarin we ons werk presenteerde, kreeg ik nog wat extra ideeën. Deze soort van review heeft me geholpen om mijn creative coding op een andere manier te benaderen en heeft me wel wat inspiratie gegeven om mijn werk verder te ontwikkelen. Het was een waardevolle en leerzame dag.
+
 ## Concept
 Mijn concept uit de conceptroulette is **Crazy 90s space psychedelica cardflip** geworden.
 
