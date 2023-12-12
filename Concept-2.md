@@ -13,3 +13,6 @@ Om dit concept uit te werken moet ik wel wat inspiratie gaan op doen aangezien i
 <img src="https://github.com/SanHont/back-to-static-creative-coding/assets/112860052/88d2ed67-2254-4ec7-a500-11ba1f260ea8" width="23%">
 <img src="https://github.com/SanHont/back-to-static-creative-coding/assets/112860052/aef578ec-2d9b-4797-b3f5-5e53fe78d0c1" width="23%">
 
+
+![image](https://github.com/SanHont/back-to-static-creative-coding/assets/112860052/2bdb056c-0d7b-405e-a17c-fdc07d5a7a2f)
+
