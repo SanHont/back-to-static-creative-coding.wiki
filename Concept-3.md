@@ -18,3 +18,4 @@ Om dit concept uit te werken moet ik wel wat inspiratie gaan op doen aangezien i
 <img src="https://github.com/SanHont/back-to-static-creative-coding/assets/112860052/fbc71309-9474-4dcd-921c-34fddf08a349" width="30%">
 <img src="https://github.com/SanHont/back-to-static-creative-coding/assets/112860052/58592205-34db-4b24-a908-5fd2bc35fb2f" width="30%">
 
+Uit mijn onderzoek komt dat er een duidelijke kleuren palette is die bij deze retro lines horen. Die ga ik daarom ook gebruiken tijdens het bouwen.
